@@ -73,14 +73,24 @@
       <div class="timeline-item">
         <span class="timeline-date">28–29 Nov | Hackathon</span>
         <span class="timeline-title">🇬🇧 Reality Check</span>
-        <span class="timeline-project">Robotics hackathon</span>
+        <span class="timeline-project">PoseFit v2</span>
         <span class="timeline-desc"
-          >📍 London<br />Trained a control policy for a UR12e robot arm,
-          judged offline in a sandbox on real robot trials with one scored run
-          per team per hour · my 44th hackathon</span
+          >📍 London<br />A UR12e robot arm that places M16 bolts &amp; M30
+          nuts into a fixture to sub-millimetre precision: one small
+          YOLO11s-seg model segments the parts from the wrist camera, then
+          classical robotics does the rest (multi-view 3D CAD pose fitting,
+          Jacobian IK, deterministic grasp skills kept under the speed &amp;
+          force limits) · trained on synthetic sim renders on Modal, every
+          change A/B tested in MuJoCo &amp; on H100s before submitting · final
+          judged score 91.32, rank #9, zero safety warnings · my 44th
+          hackathon</span
         >
         <span class="timeline-links"
-          ><a href="https://github.com/tika/realitycheck">github</a></span
+          ><a href="https://github.com/tika/realitycheck">github</a
+          ><a href="https://github.com/keanucz/realitycheck-policy">policy</a
+          ><a href="https://huggingface.co/keanucz/realitycheck-tika-v2-policy"
+            >weights</a
+          ></span
         >
       </div>
       <div class="timeline-item">
