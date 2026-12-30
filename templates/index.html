@@ -1,4 +1,10 @@
-{% extends "base.html" %} {%- block main -%} {%- filter indent -%}{%- filter
+{% extends "base.html" %}
+
+{%- block description %}
+    <meta name="description" content="Keanu Czirjak is a founding engineer at siliXon, an MLH Top 50 Hacker and a builder working across software, electronics and robotics.">
+{%- endblock -%}
+
+{%- block main -%} {%- filter indent -%}{%- filter
 indent -%} {# Insert vCard above the homepage content #} {% include
 "partials/vcard.html" %} {%- if section.content -%}
 <header class="content {%- if section.extra.framed %} framed{%- endif -%}">
